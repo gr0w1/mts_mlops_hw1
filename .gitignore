@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Пользовательские данные и результаты (директории остаются за счёт .gitkeep)
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
+
+# Системное
+.DS_Store
+.ipynb_checkpoints/
